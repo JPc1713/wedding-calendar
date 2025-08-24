@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+SUMMARY:Jose & Stephanie's Wedding Day
+DTSTART:20260912T130000Z
+DTEND:20260912T220000Z
+DESCRIPTION:We can't wait to see you! Make sure to check www.ouitofrance26.com for all the latest updates
+LOCATION:Chateau Pennautier, France
+END:VEVENT
+END:VCALENDAR
